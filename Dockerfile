@@ -2,7 +2,7 @@
 # the same image as `rake image:build`. The Rakefile passes every one of them
 # explicitly, and the mirror rewrites both together.
 ARG TRAEFIK_VERSION=3.8.2
-ARG BASE_DIGEST=sha256:085b2d802014a3bc80d592ed52a27375735e93b6041c72bac6f1479e1a7118da
+ARG BASE_DIGEST=sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531
 ARG BUILDER_IMAGE=alpine:3.24.1
 ARG BUILDER_DIGEST=sha256:28bd5fe8b56d1bd048e5babf5b10710ebe0bae67db86916198a6eec434943f8b
 ARG REWRITEBODY_VERSION=v0.3.1
@@ -43,7 +43,7 @@ RUN set -ex; \
 FROM scratch
 ARG BASE_DIGEST
 ARG TRAEFIK_VERSION
-ARG IMAGE_VERSION=3.8.2-scratch.0
+ARG IMAGE_VERSION=3.8.2-scratch.1
 ARG SOURCE_COMMIT=unknown
 
 LABEL org.opencontainers.image.version="${IMAGE_VERSION}" \
