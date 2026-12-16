@@ -1147,13 +1147,13 @@ IMAGE = Image.new(
   traefik_version: "3.8.2",
   # The manifest list behind traefik:v<version>. `rake image:versions` prints
   # the tag's current one.
-  base_digest: "sha256:2726607832a1f9475c4b011547ccc27bba3d29bca70841696e46fd3f3cdaf267",
+  base_digest: "sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968",
   # Only unpacks plugin archives and sets a file capability, but pinned all the
   # same so that a build is reproducible. Bumped by hand.
   builder_image: "alpine:3.24.1",
   builder_digest: "sha256:28bd5fe8b56d1bd048e5babf5b10710ebe0bae67db86916198a6eec434943f8b",
   # Bumped when the image changes but Traefik does not; reset on a version bump.
-  revision: 2,
+  revision: 3,
   platforms: ["linux/amd64", "linux/arm64"].map { |text| Image::Platform.parse(text) },
   plugins: [
     Image::Plugin.new(
